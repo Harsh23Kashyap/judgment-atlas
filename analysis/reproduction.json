@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "fresh_results_byte_identical": true,
+  "frozen_files": 8,
+  "independent_model_references_passed": 6,
+  "notes": "Fresh recomputation from unchanged acquired CSVs; no participant recruitment, imputation or source correction"
+}

@@ -1,0 +1,29 @@
+# Requirements composition: released-data reproduction and missing-cell bounds
+
+14 December 2026. This plan is fixed after the paper, example output, instrument document and an initial CSV preview were read, but before aggregate outcome analysis, fitted models or bound computations. It is not an outcome-blind preregistration. No new human study or original-paper correction is claimed.
+
+## Fixed inputs and cleaning
+
+Use only the exact hash-bound MITMDataFile.csv and PacDataFile.csv linked by Hanan Hibshi's RE2015 publication page. Keep raw files unchanged and outside the public release. Parse CSV using Python csv with universal newlines; trim header/value surrounding whitespace. ID is an opaque within-file grouping key. Do not link Man/Pac IDs across threats or publish them. Blank strings become missing, never zero. Reject nonblank values outside each declared domain. GroupID is not a model covariate. No outcome-driven exclusions or additional recruitment.
+
+Verify each ID has one row per network and fixed transaction/password/timer/score within that file. Duplicate ID/network or conflicting assigned factors is an input gate failure; do not silently choose a row. Preserve all structural failures. Missing outcomes are retained for bounds but excluded for that model's complete-case fit. No participant demographic or open-text inference is performed.
+
+## Reproduction, separate from extension
+
+Outcome OverallRating only; numeric encoding −1/0/+1 as in the paper. Fit Gaussian random-intercept model with fixed intercept, PublicWIFI, VPNEncrypted, VPNUnencrypted (employer reference), transaction F (E reference), password weak (strong reference), timer yes (no reference). Fit a null intercept-plus-random-intercept model on exactly the same observed outcome rows. Primary likelihood comparison uses ML, not REML. Also fit the full model with REML as a declared source-ambiguity sensitivity. Report rows, IDs, coefficients, standard errors, residual/subject variance, log likelihood, ML likelihood-ratio statistic and six degrees of freedom. Compare with the archived example numbers as an acquisition-bound reproduction, not a pass/fail requirement to reproduce different source rows. Retain discrepancies and warnings.
+
+Authored implementation profiles the single nonnegative variance ratio using block-wise random-intercept covariance algebra, then estimates fixed effects by generalized least squares. Use fixed bounds log(1+ratio) in [0, log(1+1e6)], a fixed 129-point coarse grid followed by bounded scalar optimization around the lowest grid value, and compare endpoints. REML includes log determinant of X'V^-1X and N−p degrees of freedom. An independent statsmodels MixedLM fit with predeclared Powell optimizer is a numerical reference, not a hyperparameter search. If it fails or disagrees, retain both; no selective retry to achieve published coefficients. Check block covariance products against a dense matrix implementation at fixed variance ratios 0, .5 and 2 on the full-model design for each threat.
+
+## Primary extension: what blanks permit
+
+Primary contrast: within the MITM file, PublicWIFI minus employer-network probability of a response being rated inadequate (OverallRating = −1). This is a perceived-adequacy contrast, not a risk or treatment effectiveness estimate. Include every ID in the released file. For an observed rating, the indicator is fixed; for a blank, it can be 0 or 1. Per-ID difference bounds are [lowerA−upperB, upperA−lowerB]; average over all IDs. These are sharp bounds for that single finite-cohort contrast under arbitrary blank assignments, not confidence intervals and not a missing-at-random assumption. Report complete-pair contrast with its denominator beside the full-cohort bounds.
+
+Secondary, exhaustively report both threats and all three non-reference network contrasts under the same rule. Also report −1/0/+1 mean-rating difference bounds, assigning missing outcomes their full permitted [−1,+1] range. Per-network category frequencies and unknown counts, and all 64 possible vignette cells (including empty cells), must remain visible. Do not collapse missing and adequate categories. The released data may not exactly match the paper's analyzed version.
+
+A separate participant bootstrap of complete paired inadequacy differences gives a sampling illustration, not a correction for missingness: 4,000 replicates, seed 731, sorted-ID order, resample whole participant differences. Report percentile 2.5/97.5 intervals separately from deterministic completion bounds. No population generalization, multiplicity-adjusted discovery, individual evaluation or expertise ranking is intended.
+
+## Checks and useful application
+
+Independent checker reconstructs every aggregate count and bound endpoint directly from rows, materializes endpoint assignments, and exhaustively enumerates all binary unknown completions for authored toy pairs up to four IDs. Bounds for different contrasts are individually sharp, not necessarily jointly attainable. Compare the profiled mixed-model estimates with the independent implementation and retain numerical differences. First complete outputs are saved before fresh reproduction; raw hashes and frozen source hashes are checked on every run.
+
+The application is a historical survey evidence desk: select a requirement composition, view observed category distribution plus unknown cells, compare a network change, inspect completion bounds separately from paired-sampling intervals, retain assumptions/notes and export a review memo. It must say perceptions are not a security certification and that the 2015 instrument's SSL/password wording is historical, not current deployment advice. Only authored aggregate outputs are published; no original participant IDs, raw rows, PDF or survey document are redistributed.

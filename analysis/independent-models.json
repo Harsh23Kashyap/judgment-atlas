@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "threat": "MITM",
+      "model": "ml_full",
+      "converged": true,
+      "max_beta_difference": 3.590795605301622e-09,
+      "log_likelihood_difference": 6.400568963726982e-11,
+      "warnings": [],
+      "passed": true,
+      "dense_covariance": [
+        {
+          "ratio": 0,
+          "max_difference": 0.0
+        },
+        {
+          "ratio": 0.5,
+          "max_difference": 2.220446049250313e-16
+        },
+        {
+          "ratio": 2,
+          "max_difference": 4.440892098500626e-16
+        }
+      ]
+    },
+    {
+      "threat": "MITM",
+      "model": "ml_null",
+      "converged": true,
+      "max_beta_difference": 5.513670298107343e-09,
+      "log_likelihood_difference": 2.7358737497706898e-09,
+      "warnings": [],
+      "passed": true,
+      "dense_covariance": [
+        {
+          "ratio": 0,
+          "max_difference": 0.0
+        },
+        {
+          "ratio": 0.5,
+          "max_difference": 2.220446049250313e-16
+        },
+        {
+          "ratio": 2,
+          "max_difference": 4.440892098500626e-16
+        }
+      ]
+    },
+    {
+      "threat": "MITM",
+      "model": "reml_full",
+      "converged": true,
+      "max_beta_difference": 5.649699819088028e-09,
+      "log_likelihood_difference": 1.6541434888495132e-10,
+      "warnings": [],
+      "passed": true,
+      "dense_covariance": [
+        {
+          "ratio": 0,
+          "max_difference": 0.0
+        },
+        {
+          "ratio": 0.5,
+          "max_difference": 2.220446049250313e-16
+        },
+        {
+          "ratio": 2,
+          "max_difference": 4.440892098500626e-16
+        }
+      ]
+    },
+    {
+      "threat": "Packet",
+      "model": "ml_full",
+      "converged": true,
+      "max_beta_difference": 3.879365856329642e-10,
+      "log_likelihood_difference": 3.197442310920451e-14,
+      "warnings": [],
+      "passed": true,
+      "dense_covariance": [
+        {
+          "ratio": 0,
+          "max_difference": 0.0
+        },
+        {
+          "ratio": 0.5,
+          "max_difference": 1.6653345369377348e-16
+        },
+        {
+          "ratio": 2,
+          "max_difference": 2.220446049250313e-16
+        }
+      ]
+    },
+    {
+      "threat": "Packet",
+      "model": "ml_null",
+      "converged": true,
+      "max_beta_difference": 3.667871562029745e-12,
+      "log_likelihood_difference": 2.8421709430404007e-13,
+      "warnings": [],
+      "passed": true,
+      "dense_covariance": [
+        {
+          "ratio": 0,
+          "max_difference": 0.0
+        },
+        {
+          "ratio": 0.5,
+          "max_difference": 1.6653345369377348e-16
+        },
+        {
+          "ratio": 2,
+          "max_difference": 2.220446049250313e-16
+        }
+      ]
+    },
+    {
+      "threat": "Packet",
+      "model": "reml_full",
+      "converged": true,
+      "max_beta_difference": 5.157419907808602e-10,
+      "log_likelihood_difference": 1.6342482922482304e-13,
+      "warnings": [],
+      "passed": true,
+      "dense_covariance": [
+        {
+          "ratio": 0,
+          "max_difference": 0.0
+        },
+        {
+          "ratio": 0.5,
+          "max_difference": 1.6653345369377348e-16
+        },
+        {
+          "ratio": 2,
+          "max_difference": 2.220446049250313e-16
+        }
+      ]
+    }
+  ]
+}

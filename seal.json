@@ -1,0 +1,10 @@
+{
+  "PROTOCOL.md": "fac03e294c43685f1bb13d75e5f421c755edfa220bbf79d7fc2b920ac39df56a",
+  "requirements.txt": "05cd9eb6a9b3fa7b8d628e535877ec5883ee2603b2dad93ee58e8eb38c34d372",
+  "acquire.py": "cb850ff28953e503a940c151bab1929cc7a6e4dae5ce2c57dacc9be12c91c6d8",
+  "data_io.py": "2105d1d456e0b51735e8fdf233f26e9ea9345c83c2a5c04e417c2530b925bacd",
+  "mixed_model.py": "3d1b6ff2f46529dd0b025f1cf25e9bda41c107cbacac774f6ba13c84c5df4e07",
+  "study.py": "7ace4b2589f14b3a71d51cdbb50b7622a7eeb4ebb19084abc557d29bb55d6eb1",
+  "check.py": "a87ea19888cce25225e94f2825967570b74a263a31b648f9f3f6ce3a376c5fbe",
+  "independent_models.py": "1d43724ae33ae81fe8d3a656b8ce07317d15e4aba6a540ab8b0dea31d4bc630c"
+}

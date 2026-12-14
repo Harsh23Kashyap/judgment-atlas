@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "contrasts": 6,
+  "replicates_per_contrast": 4000,
+  "scope": "Post-collection independent check of declared resampling and percentile interpolation; does not remedy missingness or degenerate zero-difference bootstrap"
+}

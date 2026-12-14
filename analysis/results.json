@@ -1,0 +1,1083 @@
+{
+  "scope": "Historical survey perceptions; complete-case reproduction and finite-cohort completion bounds, not security effectiveness",
+  "datasets": {
+    "MITM": {
+      "source": "MITMDataFile.csv",
+      "sha256": "03295244f84b5b5e8096f8f64293bf168ce0df673cfa1c84c2c1b74154fa5227",
+      "rows": 692,
+      "participants": 173,
+      "observed_overall": 685,
+      "unknown_overall": 7,
+      "category_counts": {
+        "inadequate": 288,
+        "adequate": 362,
+        "excessive": 35
+      },
+      "models": {
+        "names": [
+          "Intercept",
+          "PublicWIFI",
+          "VPNEncrypted",
+          "VPNUnencrypted",
+          "TransactionF",
+          "PasswordWeak",
+          "TimerYes"
+        ],
+        "ml_full": {
+          "beta": [
+            -0.24149472298716818,
+            -0.49887132589714,
+            0.032552138516956666,
+            -0.23665986746935283,
+            -0.03180756412512298,
+            0.06172073676697858,
+            0.13763250130046165
+          ],
+          "standard_errors": [
+            0.07084123547583882,
+            0.04790544735265465,
+            0.047738265481620565,
+            0.04773789918074624,
+            0.05736958640842262,
+            0.06908525556661338,
+            0.07839878289044926
+          ],
+          "subject_variance": 0.09146788654610613,
+          "residual_variance": 0.19508078983705845,
+          "variance_ratio": 0.46887182803855176,
+          "log_likelihood": -502.95114586346983,
+          "rows": 685,
+          "participants": 173,
+          "reml": false,
+          "null": false,
+          "optimizer": "129point profile grid + bounded local scalar optimization + endpoints",
+          "at_upper_bound": false
+        },
+        "ml_null": {
+          "beta": [
+            -0.3686982523469203
+          ],
+          "standard_errors": [
+            0.028872123097951473
+          ],
+          "subject_variance": 0.07959564486019279,
+          "residual_variance": 0.25545229181451923,
+          "variance_ratio": 0.3115871237435842,
+          "log_likelihood": -574.0387708329698,
+          "rows": 685,
+          "participants": 173,
+          "reml": false,
+          "null": true,
+          "optimizer": "129point profile grid + bounded local scalar optimization + endpoints",
+          "at_upper_bound": false
+        },
+        "reml_full": {
+          "beta": [
+            -0.24147579882330508,
+            -0.4988519401801283,
+            0.03256837232742883,
+            -0.23665440561977566,
+            -0.03180142820733976,
+            0.06167628895603802,
+            0.137620189170709
+          ],
+          "standard_errors": [
+            0.07156894929866786,
+            0.04804722706127063,
+            0.04787923821686083,
+            0.047878875960582996,
+            0.058044825606322174,
+            0.06989769011262162,
+            0.07932043495620186
+          ],
+          "subject_variance": 0.0945092639527927,
+          "residual_variance": 0.19623098165263625,
+          "variance_ratio": 0.48162254072647365,
+          "log_likelihood": -517.7844486237988,
+          "rows": 685,
+          "participants": 173,
+          "reml": true,
+          "null": false,
+          "optimizer": "129point profile grid + bounded local scalar optimization + endpoints",
+          "at_upper_bound": false
+        },
+        "likelihood_ratio": 142.17524993899997,
+        "degrees_of_freedom": 6,
+        "p_value": 3.481863548384873e-28
+      },
+      "contrasts": [
+        {
+          "network": "PublicWIFI",
+          "reference": "EmpNetwork",
+          "participants": 173,
+          "inadequacy": {
+            "lower": 0.4161849710982659,
+            "upper": 0.44508670520231214,
+            "lower_fraction": "72/173",
+            "upper_fraction": "77/173",
+            "complete_pairs": 168,
+            "complete_pair_mean": 0.44047619047619047,
+            "bootstrap_percentile95": [
+              0.35714285714285715,
+              0.5238095238095238
+            ],
+            "bootstrap_seed": 731
+          },
+          "numeric_rating": {
+            "lower": -0.5202312138728323,
+            "upper": -0.4624277456647399,
+            "lower_fraction": "-90/173",
+            "upper_fraction": "-80/173",
+            "complete_pairs": 168,
+            "complete_pair_mean": -0.5059523809523809
+          }
+        },
+        {
+          "network": "VPNEncrypted",
+          "reference": "EmpNetwork",
+          "participants": 173,
+          "inadequacy": {
+            "lower": -0.04046242774566474,
+            "upper": -0.023121387283236993,
+            "lower_fraction": "-7/173",
+            "upper_fraction": "-4/173",
+            "complete_pairs": 170,
+            "complete_pair_mean": -0.03529411764705882,
+            "bootstrap_percentile95": [
+              -0.11764705882352941,
+              0.047058823529411764
+            ],
+            "bootstrap_seed": 731
+          },
+          "numeric_rating": {
+            "lower": 0.011560693641618497,
+            "upper": 0.046242774566473986,
+            "lower_fraction": "2/173",
+            "upper_fraction": "8/173",
+            "complete_pairs": 170,
+            "complete_pair_mean": 0.03529411764705882
+          }
+        },
+        {
+          "network": "VPNUnencrypted",
+          "reference": "EmpNetwork",
+          "participants": 173,
+          "inadequacy": {
+            "lower": 0.1676300578034682,
+            "upper": 0.18497109826589594,
+            "lower_fraction": "29/173",
+            "upper_fraction": "32/173",
+            "complete_pairs": 170,
+            "complete_pair_mean": 0.17647058823529413,
+            "bootstrap_percentile95": [
+              0.08823529411764706,
+              0.2647058823529412
+            ],
+            "bootstrap_seed": 731
+          },
+          "numeric_rating": {
+            "lower": -0.2543352601156069,
+            "upper": -0.21965317919075145,
+            "lower_fraction": "-44/173",
+            "upper_fraction": "-38/173",
+            "complete_pairs": 170,
+            "complete_pair_mean": -0.23529411764705882
+          }
+        }
+      ],
+      "cells": [
+        {
+          "network": "EmpNetwork",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "no",
+          "total": 19,
+          "inadequate": 5,
+          "adequate": 14,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "EmpNetwork",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "yes",
+          "total": 21,
+          "inadequate": 3,
+          "adequate": 15,
+          "excessive": 3,
+          "unknown": 0
+        },
+        {
+          "network": "EmpNetwork",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "no",
+          "total": 41,
+          "inadequate": 11,
+          "adequate": 29,
+          "excessive": 1,
+          "unknown": 0
+        },
+        {
+          "network": "EmpNetwork",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "EmpNetwork",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "no",
+          "total": 28,
+          "inadequate": 10,
+          "adequate": 16,
+          "excessive": 1,
+          "unknown": 1
+        },
+        {
+          "network": "EmpNetwork",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "yes",
+          "total": 24,
+          "inadequate": 5,
+          "adequate": 17,
+          "excessive": 2,
+          "unknown": 0
+        },
+        {
+          "network": "EmpNetwork",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "no",
+          "total": 40,
+          "inadequate": 13,
+          "adequate": 19,
+          "excessive": 7,
+          "unknown": 1
+        },
+        {
+          "network": "EmpNetwork",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "no",
+          "total": 19,
+          "inadequate": 15,
+          "adequate": 4,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "yes",
+          "total": 21,
+          "inadequate": 14,
+          "adequate": 5,
+          "excessive": 1,
+          "unknown": 1
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "no",
+          "total": 41,
+          "inadequate": 29,
+          "adequate": 11,
+          "excessive": 1,
+          "unknown": 0
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "no",
+          "total": 28,
+          "inadequate": 17,
+          "adequate": 10,
+          "excessive": 0,
+          "unknown": 1
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "yes",
+          "total": 24,
+          "inadequate": 18,
+          "adequate": 5,
+          "excessive": 1,
+          "unknown": 0
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "no",
+          "total": 40,
+          "inadequate": 28,
+          "adequate": 11,
+          "excessive": 0,
+          "unknown": 1
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "no",
+          "total": 19,
+          "inadequate": 5,
+          "adequate": 12,
+          "excessive": 2,
+          "unknown": 0
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "yes",
+          "total": 21,
+          "inadequate": 3,
+          "adequate": 16,
+          "excessive": 2,
+          "unknown": 0
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "no",
+          "total": 41,
+          "inadequate": 8,
+          "adequate": 30,
+          "excessive": 3,
+          "unknown": 0
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "no",
+          "total": 28,
+          "inadequate": 11,
+          "adequate": 15,
+          "excessive": 2,
+          "unknown": 0
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "yes",
+          "total": 24,
+          "inadequate": 4,
+          "adequate": 18,
+          "excessive": 1,
+          "unknown": 1
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "no",
+          "total": 40,
+          "inadequate": 11,
+          "adequate": 25,
+          "excessive": 4,
+          "unknown": 0
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "no",
+          "total": 19,
+          "inadequate": 8,
+          "adequate": 11,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "yes",
+          "total": 21,
+          "inadequate": 8,
+          "adequate": 12,
+          "excessive": 1,
+          "unknown": 0
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "no",
+          "total": 41,
+          "inadequate": 18,
+          "adequate": 23,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "no",
+          "total": 28,
+          "inadequate": 16,
+          "adequate": 10,
+          "excessive": 1,
+          "unknown": 1
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "yes",
+          "total": 24,
+          "inadequate": 10,
+          "adequate": 13,
+          "excessive": 1,
+          "unknown": 0
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "no",
+          "total": 40,
+          "inadequate": 18,
+          "adequate": 21,
+          "excessive": 1,
+          "unknown": 0
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        }
+      ]
+    },
+    "Packet": {
+      "source": "PacDataFile.csv",
+      "sha256": "d7a776edd0dd3baa3ba322dcced7f92a31eaad97c3623273d6f112f029d80988",
+      "rows": 464,
+      "participants": 116,
+      "observed_overall": 283,
+      "unknown_overall": 181,
+      "category_counts": {
+        "inadequate": 0,
+        "adequate": 260,
+        "excessive": 23
+      },
+      "models": {
+        "names": [
+          "Intercept",
+          "PublicWIFI",
+          "VPNEncrypted",
+          "VPNUnencrypted",
+          "TransactionF",
+          "PasswordWeak",
+          "TimerYes"
+        ],
+        "ml_full": {
+          "beta": [
+            0.09679220724191269,
+            -0.027693305639834638,
+            0.09548445205965779,
+            -0.043264401452793005,
+            -0.03280821996167108,
+            -0.05104876505344432,
+            0.02963501639254061
+          ],
+          "standard_errors": [
+            0.054848565048315145,
+            0.04635397881184215,
+            0.03450514240836663,
+            0.03736699515335442,
+            0.04020753833660333,
+            0.05318513551557341,
+            0.05749216212115634
+          ],
+          "subject_variance": 0.021130492834191637,
+          "residual_variance": 0.049656857333157105,
+          "variance_ratio": 0.4255302080923733,
+          "log_likelihood": -15.435772491998964,
+          "rows": 283,
+          "participants": 103,
+          "reml": false,
+          "null": false,
+          "optimizer": "129point profile grid + bounded local scalar optimization + endpoints",
+          "at_upper_bound": false
+        },
+        "ml_null": {
+          "beta": [
+            0.08243576394771535
+          ],
+          "standard_errors": [
+            0.020251132252011816
+          ],
+          "subject_variance": 0.020738406821014115,
+          "residual_variance": 0.05447856413313931,
+          "variance_ratio": 0.3806709510612623,
+          "log_likelihood": -25.655883491435304,
+          "rows": 283,
+          "participants": 103,
+          "reml": false,
+          "null": true,
+          "optimizer": "129point profile grid + bounded local scalar optimization + endpoints",
+          "at_upper_bound": false
+        },
+        "reml_full": {
+          "beta": [
+            0.09697870286156599,
+            -0.027624155985160104,
+            0.09545236214202595,
+            -0.04342922508621374,
+            -0.032938834035430305,
+            -0.05123267505803088,
+            0.029545734049882012
+          ],
+          "standard_errors": [
+            0.05594273486974126,
+            0.046757608988088124,
+            0.034790320993867196,
+            0.037683041356697214,
+            0.04109659370317412,
+            0.05436144870538621,
+            0.05878426505048051
+          ],
+          "subject_variance": 0.022613523556712027,
+          "residual_variance": 0.05041146765708697,
+          "variance_ratio": 0.4485789564893368,
+          "log_likelihood": -32.14695550663357,
+          "rows": 283,
+          "participants": 103,
+          "reml": true,
+          "null": false,
+          "optimizer": "129point profile grid + bounded local scalar optimization + endpoints",
+          "at_upper_bound": false
+        },
+        "likelihood_ratio": 20.44022199887268,
+        "degrees_of_freedom": 6,
+        "p_value": 0.0023113336345965234
+      },
+      "contrasts": [
+        {
+          "network": "PublicWIFI",
+          "reference": "EmpNetwork",
+          "participants": 116,
+          "inadequacy": {
+            "lower": -0.3017241379310345,
+            "upper": 0.6810344827586207,
+            "lower_fraction": "-35/116",
+            "upper_fraction": "79/116",
+            "complete_pairs": 33,
+            "complete_pair_mean": 0.0,
+            "bootstrap_percentile95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_seed": 731
+          },
+          "numeric_rating": {
+            "lower": -1.0172413793103448,
+            "upper": 0.9482758620689655,
+            "lower_fraction": "-59/58",
+            "upper_fraction": "55/58",
+            "complete_pairs": 33,
+            "complete_pair_mean": 0.0
+          }
+        },
+        {
+          "network": "VPNEncrypted",
+          "reference": "EmpNetwork",
+          "participants": 116,
+          "inadequacy": {
+            "lower": -0.3017241379310345,
+            "upper": 0.1896551724137931,
+            "lower_fraction": "-35/116",
+            "upper_fraction": "11/58",
+            "complete_pairs": 74,
+            "complete_pair_mean": 0.0,
+            "bootstrap_percentile95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_seed": 731
+          },
+          "numeric_rating": {
+            "lower": -0.4051724137931034,
+            "upper": 0.5775862068965517,
+            "lower_fraction": "-47/116",
+            "upper_fraction": "67/116",
+            "complete_pairs": 74,
+            "complete_pair_mean": 0.08108108108108109
+          }
+        },
+        {
+          "network": "VPNUnencrypted",
+          "reference": "EmpNetwork",
+          "participants": 116,
+          "inadequacy": {
+            "lower": -0.3017241379310345,
+            "upper": 0.3879310344827586,
+            "lower_fraction": "-35/116",
+            "upper_fraction": "45/116",
+            "complete_pairs": 58,
+            "complete_pair_mean": 0.0,
+            "bootstrap_percentile95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_seed": 731
+          },
+          "numeric_rating": {
+            "lower": -0.7155172413793104,
+            "upper": 0.6637931034482759,
+            "lower_fraction": "-83/116",
+            "upper_fraction": "77/116",
+            "complete_pairs": 58,
+            "complete_pair_mean": -0.034482758620689655
+          }
+        }
+      ],
+      "cells": [
+        {
+          "network": "EmpNetwork",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "no",
+          "total": 10,
+          "inadequate": 0,
+          "adequate": 4,
+          "excessive": 1,
+          "unknown": 5
+        },
+        {
+          "network": "EmpNetwork",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "yes",
+          "total": 13,
+          "inadequate": 0,
+          "adequate": 9,
+          "excessive": 2,
+          "unknown": 2
+        },
+        {
+          "network": "EmpNetwork",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "no",
+          "total": 29,
+          "inadequate": 0,
+          "adequate": 23,
+          "excessive": 1,
+          "unknown": 5
+        },
+        {
+          "network": "EmpNetwork",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "EmpNetwork",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "no",
+          "total": 18,
+          "inadequate": 0,
+          "adequate": 10,
+          "excessive": 0,
+          "unknown": 8
+        },
+        {
+          "network": "EmpNetwork",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "yes",
+          "total": 18,
+          "inadequate": 0,
+          "adequate": 12,
+          "excessive": 1,
+          "unknown": 5
+        },
+        {
+          "network": "EmpNetwork",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "no",
+          "total": 28,
+          "inadequate": 0,
+          "adequate": 18,
+          "excessive": 0,
+          "unknown": 10
+        },
+        {
+          "network": "EmpNetwork",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "no",
+          "total": 10,
+          "inadequate": 0,
+          "adequate": 3,
+          "excessive": 0,
+          "unknown": 7
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "yes",
+          "total": 13,
+          "inadequate": 0,
+          "adequate": 4,
+          "excessive": 0,
+          "unknown": 9
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "no",
+          "total": 29,
+          "inadequate": 0,
+          "adequate": 6,
+          "excessive": 0,
+          "unknown": 23
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "no",
+          "total": 18,
+          "inadequate": 0,
+          "adequate": 4,
+          "excessive": 0,
+          "unknown": 14
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "yes",
+          "total": 18,
+          "inadequate": 0,
+          "adequate": 7,
+          "excessive": 1,
+          "unknown": 10
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "no",
+          "total": 28,
+          "inadequate": 0,
+          "adequate": 12,
+          "excessive": 0,
+          "unknown": 16
+        },
+        {
+          "network": "PublicWIFI",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "no",
+          "total": 10,
+          "inadequate": 0,
+          "adequate": 6,
+          "excessive": 2,
+          "unknown": 2
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "yes",
+          "total": 13,
+          "inadequate": 0,
+          "adequate": 8,
+          "excessive": 4,
+          "unknown": 1
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "no",
+          "total": 29,
+          "inadequate": 0,
+          "adequate": 22,
+          "excessive": 1,
+          "unknown": 6
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "no",
+          "total": 18,
+          "inadequate": 0,
+          "adequate": 10,
+          "excessive": 1,
+          "unknown": 7
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "yes",
+          "total": 18,
+          "inadequate": 0,
+          "adequate": 15,
+          "excessive": 2,
+          "unknown": 1
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "no",
+          "total": 28,
+          "inadequate": 0,
+          "adequate": 18,
+          "excessive": 5,
+          "unknown": 5
+        },
+        {
+          "network": "VPNEncrypted",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "no",
+          "total": 10,
+          "inadequate": 0,
+          "adequate": 5,
+          "excessive": 1,
+          "unknown": 4
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "E",
+          "password": "strong",
+          "timer": "yes",
+          "total": 13,
+          "inadequate": 0,
+          "adequate": 10,
+          "excessive": 0,
+          "unknown": 3
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "no",
+          "total": 29,
+          "inadequate": 0,
+          "adequate": 16,
+          "excessive": 0,
+          "unknown": 13
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "E",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "no",
+          "total": 18,
+          "inadequate": 0,
+          "adequate": 9,
+          "excessive": 0,
+          "unknown": 9
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "F",
+          "password": "strong",
+          "timer": "yes",
+          "total": 18,
+          "inadequate": 0,
+          "adequate": 14,
+          "excessive": 1,
+          "unknown": 3
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "no",
+          "total": 28,
+          "inadequate": 0,
+          "adequate": 15,
+          "excessive": 0,
+          "unknown": 13
+        },
+        {
+          "network": "VPNUnencrypted",
+          "transaction": "F",
+          "password": "weak",
+          "timer": "yes",
+          "total": 0,
+          "inadequate": 0,
+          "adequate": 0,
+          "excessive": 0,
+          "unknown": 0
+        }
+      ]
+    }
+  }
+}

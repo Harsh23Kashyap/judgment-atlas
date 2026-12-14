@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "frozen_files": 8,
+  "raw_files_reacquired_and_hash_checked": 2,
+  "independent_models": 6,
+  "model_tolerance": 1e-06,
+  "counts_bounds_bootstrap_exact": true,
+  "saved_science_unchanged": true
+}

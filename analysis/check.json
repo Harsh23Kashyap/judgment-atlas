@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "contrasts_checked": 12,
+  "cells_checked": 64,
+  "toy_states": 7380,
+  "exhaustive_completions": 69904,
+  "scope": "Finite-cohort bounds and observed counts, not a missingness-mechanism or security certification"
+}
